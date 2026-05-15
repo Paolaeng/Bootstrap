@@ -1,84 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ferramenta Contador</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <style>
-        /* Estilo para o círculo branco com o sinal colorido */
-        .icon-circle {
-            background-color: white;
-            border-radius: 50%;
-            width: 24px;
-            height: 24px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            margin-right: 8px;
-        }
-
-        /* Cores dos sinais internos */
-        .text-minus { color: #dc3545; font-weight: bold; }
-        .text-plus { color: #198754; font-weight: bold; }
-
-        /* Ajuste para botões responsivos */
-        .btn-responsive {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 10px 20px;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu Layout Holy Grail</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <nav class="navbar navbar-dark bg-dark">
-        <div class="container-fluid">
-            <span class="navbar-brand mb-0 h1">Navbar</span>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-        </div>
-    </nav>
+  <header>
+    <h1>Topo do Site</h1>
+  </header>
 
-    <main class="container mt-5 text-center">
-        <div class="bg-light p-5 rounded-3 mb-5 border">
-            <h1 class="fw-bold">Contador</h1>
-            <p class="lead"><strong>Utilize os botões abaixo para registrar uma contagem.</strong></p>
-        </div>
+  <main class="meio">
+    <nav>Menu Esquerda</nav>
 
-        <div class="row justify-content-center g-3">
-            
-            <div class="col-12 col-md-auto">
-                <button class="btn btn-success btn-lg w-100 btn-responsive">
-                    <span class="icon-circle">
-                        <i class="bi bi-plus text-plus"></i>
-                    </span>
-                    1
-                </button>
-            </div>
+    <section>
+      <h2>Conteúdo Principal</h2>
+      <p></p>
+    </section>
 
-            <div class="col-12 col-md-auto">
-                <button class="btn btn-danger btn-lg w-100 btn-responsive">
-                    <span class="icon-circle">
-                        <i class="bi bi-dash text-minus"></i>
-                    </span>
-                    1
-                </button>
-            </div>
+    <aside>Lateral Direita</aside>
+  </main>
 
-            <div class="col-12 mt-4">
-                <div class="display-1 fw-bold">0</div>
-            </div>
-        </div>
-    </main>
+  <footer>
+    <p>Rodapé do Site</p>
+  </footer>
 
-    <footer class="text-center mt-5 py-4 border-top">
-        <p class="text-muted"><em>Copyright &copy; 2026 Paola Carvalho Sanches</em></p>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
