@@ -1,0 +1,65 @@
+/*CSS global */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Para não quebrar o tamanho das caixas */
+}
+
+body {
+  display: flex;
+  flex-direction: column; /* Para organizar os filhos na vertical */
+  min-height: 100vh; /* Para que o corpo tenha no mínimo o tamanho da tela */
+}
+
+header,
+footer {
+  background-color: lightgrey;
+  padding: 20px;
+  text-align: center;
+}
+.meio {
+  display: flex;
+  flex-direction: row; /* Para colocar o Menu, Section e Aside lado a lado */
+  flex-grow: 1; /* Faz o meio esticar para ocupar o espaço que sobrar */
+}
+
+nav {
+  background-color: orange;
+  width: 150px;
+}
+
+section {
+  background-color: #fafafa;
+  flex-grow: 1; /* A section cresce e empurra o resto para os lados */
+  padding: 20px;
+}
+
+aside {
+  background-color: lightblue;
+  width: 150px;
+}
+/* Configuração para celular */
+@media screen and (max-width: 600px) {
+  /* No celular, o meio vira uma pilha (um embaixo do outro) */
+  .meio {
+    flex-direction: column;
+  }
+
+  nav,
+  aside {
+    min-height: 50px; /* Para o texto não ficar colado nas bordas */
+    display: flex;
+    align-items: center; /* Para centralizar o texto verticalmente na barrinha */
+    justify-content: center; /* Para centralizar o texto horizontalmente */
+    width: 100%;
+    text-align: center; /* Para centralizar o texto */
+    padding: 10px; /* Para dar uma "altura" maior para a barra não ficar tão estreita */
+  }
+
+  /* Colocar o Conteúdo no topo da pilha do meio */
+  section {
+    width: 100%;
+    order: -1;
+  }
+}
